@@ -1,5 +1,3 @@
-# Setup
-
 build.gradle:
 ```
 repositories {
