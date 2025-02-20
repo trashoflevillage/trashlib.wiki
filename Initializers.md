@@ -1,5 +1,7 @@
-To avoid the need to make registry methods over and over again for several mods, Trashlib adds registry methods for blocks and items.
+# Explanation
+To avoid the need to make registry methods over and over again for several mods, Trashlib adds Initializer objects for several registries. The usage of them may vary between each class, but the basic idea is outlined below:
 
+# Usage
 To register a block, you'll need to create a BlockInitializer object, like so:
 ```java
 public static final BlockInitializer initializer = new BlockInitializer("mod_id");
@@ -18,4 +20,7 @@ This method will automatically register a block item for your block. If for what
 
 If your block has a custom class with a unique set of parameters, you can replace ``Block::new`` with ``(settings) -> new Block(settings)``.
 
-All of this same logic can be applied to registering an item, except you should be using an ItemInitializer instead of a BlockInitializer.
+# Initializers
+`BlockInitializer`
+`ItemInitializer
+`FeatureInitializer`
