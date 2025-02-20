@@ -21,6 +21,6 @@ This method will automatically register a block item for your block. If for what
 If your block has a custom class with a unique set of parameters, you can replace ``Block::new`` with ``(settings) -> new Block(settings)``.
 
 # Initializers
-`BlockInitializer`
-`ItemInitializer
-`FeatureInitializer`
+- `BlockInitializer`
+- `ItemInitializer`
+- `FeatureInitializer`
