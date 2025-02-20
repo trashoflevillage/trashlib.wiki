@@ -1,7 +1,10 @@
 # Explanation
 Trashlib adds some custom [generated feature](https://minecraft.wiki/w/Feature) types. They are listed here, with examples.
 
+# Features & Examples
 ## Crystal Spike
+Generates a large crystal that protrudes outwards in two opposing directions.
+
 ```json
 {
   "type": "trashlib:crystal_spike",
