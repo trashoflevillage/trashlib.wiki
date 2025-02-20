@@ -1,5 +1,5 @@
 # Explanation
-To avoid the need to make registry methods over and over again for several mods, Trashlib adds Initializer objects for several registries. The usage of them may vary between each class, but the basic idea is outlined below:
+To avoid the need to make registry methods over and over again for several mods, Trashlib adds Initializer objects for several registries. The usage of them may vary between each class, but the basic idea is outlined below.
 
 # Usage
 To register a block, you'll need to create a BlockInitializer object, like so:
