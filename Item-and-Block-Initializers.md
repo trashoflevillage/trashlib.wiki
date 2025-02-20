@@ -5,16 +5,16 @@ To register a block, you'll need to create a BlockInitializer object, like so:
 public static final BlockInitializer initializer = new BlockInitializer("mod_id");
 ```
 
-Using this BlockInitializer, you'll be able to register as many blocks as you'd like using the registerBlock method.
+Using this BlockInitializer, you'll be able to register as many blocks as you'd like using the register method.
 ```java
-public static final Block MY_BLOCK = initializer.registerBlock(
+public static final Block MY_BLOCK = initializer.register(
        "my_block",
        Block::new,
        AbstractBlock.Settings.create()
 );
 ```
 
-This method will automatically register a block item for your block. If for whatever reason you don't want this, then you can add `false` as a fourth input to the registerBlock method.
+This method will automatically register a block item for your block. If for whatever reason you don't want this, then you can add `false` as a fourth input to the register method.
 
 If your block has a custom class with a unique set of parameters, you can replace ``Block::new`` with ``(settings) -> new Block(settings)``.
 
