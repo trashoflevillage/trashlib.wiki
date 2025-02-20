@@ -24,3 +24,7 @@ If your block has a custom class with a unique set of parameters, you can replac
 - `BlockInitializer`
 - `ItemInitializer`
 - `FeatureInitializer`
+
+# Custom Initializers
+If you want an initializer for something, but Trashlib doesn't provide one, then you can make your own Initializer class by extending `AbstractInitializer`.
+If you need examples, look at the initializer classes that are built into Trashlib.
