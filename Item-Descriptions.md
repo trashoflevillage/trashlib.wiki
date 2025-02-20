@@ -1,5 +1,7 @@
-Trashlib makes it incredibly easy to add descriptions to items. No code is involved, just language files!
+# Explanation
+Trashlib comes with a built-in description system that makes it really easy to add multilined descriptions to items.
 
+# Usage
 To give an item a description, go to your mod's language file... Let's use this as an example:
 ```json
 {
