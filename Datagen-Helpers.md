@@ -21,5 +21,5 @@ If you wish to use these, use `TrashlibRecipeGenerator` instead of `RecipeGenera
 | offerShovelRecipe(output, material) | Creates a shovel recipe. |
 | offerHoeRecipe(output, material) | Creates a hoe recipe. |
 | offerRecipesForToolset(output, sword, pickaxe, axe, shovel, hoe) | Creates a recipe for a whole toolset. |
-| offerSmeltingAndBlasting(inputs, category, output, experience, cookingTime, group) | Creates both a smelting and blasting recipe. The blasting recipe will halve the cooking time. |
-| offerSmeltingAndSmoking(inputs, category, output, experience, cookingTime, group) | Creates both a smelting and smoking recipe. The blasting recipe will halve the cooking time. |
+| offerSmeltingAndBlasting(inputs, category, output, experience, cookingTime, group) | Creates both a smelting and a blasting recipe. The blasting recipe will halve the cooking time. |
+| offerSmeltingAndSmoking(inputs, category, output, experience, cookingTime, group) | Creates both a smelting and a smoking recipe. The blasting recipe will halve the cooking time. |
