@@ -17,7 +17,7 @@ If you wish to use these, use `TrashlibRecipeGenerator` instead of `RecipeGenera
 | -------- | ------- |
 | offerSwordRecipe(output, material) | Creates a sword recipe. |
 | offerPickaxeRecipe(output, material) | Creates a pickaxe recipe. |
-| offerAxeRecipe(output, material) | Creates a axe recipe. |
+| offerAxeRecipe(output, material) | Creates an axe recipe. |
 | offerShovelRecipe(output, material) | Creates a shovel recipe. |
 | offerHoeRecipe(output, material) | Creates a hoe recipe. |
 | offerRecipesForToolset(output, sword, pickaxe, axe, shovel, hoe) | Creates a recipe for a whole toolset. |
