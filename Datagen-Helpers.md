@@ -1,7 +1,4 @@
-# Datagen Helpers
-Below are methods that Trashlib adds that may help with the use of datagen.
-
-## Loot Tables
+# Loot Tables
 If you wish to use these, extend `TrashlibBlockLootTableProvider` rather than `FabricBlockLootTableProvider`.
 
 | Method    | Explanation |
@@ -10,7 +7,7 @@ If you wish to use these, extend `TrashlibBlockLootTableProvider` rather than `F
 | `addOreDrops(block, item, min, max)` | Generates a loot table for an ore block. The ore will drop `item` unless mined with silk touch. Automatically adds fortune bonuses.     |
 | `addOreDrops(block, item)`    | Shorthand for `addOreDrops(block, item, 1, 1)`    |
 
-## Recipes
+# Recipes
 If you wish to use these, instantiate `TrashlibRecipeGenerator` instead of `RecipeGenerator.`
 
 | Method    | Explanation |
