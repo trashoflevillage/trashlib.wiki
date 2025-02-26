@@ -11,7 +11,7 @@ If you wish to use these, extend `TrashlibBlockLootTableProvider` rather than `F
 | `addOreDrops(block, item)`    | Shorthand for `addOreDrops(block, item, 1, 1)`    |
 
 ## Recipes
-If you wish to use these, use `TrashlibRecipeGenerator` instead of `RecipeGenerator.`
+If you wish to use these, instantiate `TrashlibRecipeGenerator` instead of `RecipeGenerator.`
 
 | Method    | Explanation |
 | -------- | ------- |
